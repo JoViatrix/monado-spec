@@ -1,8 +1,8 @@
-%global commit 55a136f
-%global datetimever 20261128061855a136f
+%global commit b5c70e1
+%global datetimever 202612011416b5c70e1
 
 Name: monado
-Version: 20261128061855a136f
+Version: 202612011416b5c70e1
 Release: 1%{?dist}
 Summary: Monado - XR Runtime (XRT)
 
@@ -102,6 +102,9 @@ systems in the near future.
 
 
 %changelog
+* Tue Dec 01 2026 GitHub Actions <actions@github.com> - 202612011416b5c70e1-1
+- Auto-update to Monado commit b5c70e1
+
 * Sat Nov 28 2026 GitHub Actions <actions@github.com> - 20261128061855a136f-1
 - Auto-update to Monado commit 55a136f
 
